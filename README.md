@@ -17,6 +17,16 @@ The profile desk is based on the open source Profile Desk Frame by Palmer Purcel
 [@c.plot_ on Instagram](https://www.instagram.com/c.plot_/)). The coffee table is designed by
 CPlot too.
 
+## Team
+
+Created by María Florencia Prado ([@mfprado](https://github.com/mfprado)), who started the
+project and maintains it together with:
+
+- **Palmer Purcell** ([@cplot-design](https://github.com/cplot-design)), industrial designer
+  and founder of CPlot. Designed the Profile Desk Frame and the coffee table.
+- **Sebastián Cala** ([@srcg54](https://github.com/srcg54)), electrical engineer and creator of
+  [Ranura](https://ranura.srcg-labs.online), a T-slot furniture configurator.
+
 ## Contributing
 
 You don't need to code. Designers are welcome: the AI agent does the programming, you make
