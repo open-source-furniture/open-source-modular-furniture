@@ -34,6 +34,22 @@ Just cloned this repository for someone ("clone it and let's start working there
 inside the clone and follow the `contribute` skill from the start: ask what they want to
 do, then start the site.
 
+## Site layout
+
+The home page (`#home`) is the first page on a first visit: what the project is, how it
+works, a card per piece and the latest ideas. The site name in the top bar links back to it.
+
+The top bar groups the pieces by furniture type (Shelving, Desks & tables, …), one menu per
+type, with the Ideas board at the end. Each piece has its own URL hash, so
+`…/open-source-modular-furniture/#desk` opens the profile desk directly.
+
+To add a piece, add it to its group in `src/catalog.js` (or start a new group) and give it
+an entry in `TABS` in `src/main.js` with the same id. Give it a `render` too: a still of its
+3D view at the default settings in `assets/renders/`, shown on its home page card.
+
+How each piece is built, and the sizes still to verify, are in
+[`docs/construction.md`](docs/construction.md).
+
 ## Working here
 
 - **Start from the latest version.** When you open the repo, pull `main` first. In Claude

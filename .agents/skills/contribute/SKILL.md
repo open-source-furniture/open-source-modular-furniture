@@ -184,8 +184,8 @@ Rules for any change:
   part or a warning.
 - **Don't invent part facts.** Sizes, prices and specs come from a listing, a datasheet or
   the designer's measurements. Record where each came from in a comment with the date,
-  like `FLANGES` in `src/calc.js`. If something isn't known, say so in the README's
-  *Assumptions to verify*, not a made-up value.
+  like `FLANGES` in `src/calc.js`. If something isn't known, say so under
+  *Assumptions to verify* in `docs/construction.md`, not a made-up value.
 - **Don't break the existing pieces.** After every round, check the Rod shelf and Profile
   desk pages still show their 3D view and parts list.
 - Keep the change to what was agreed. Ideas for other changes go in a list for the PR's
