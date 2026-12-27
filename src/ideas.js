@@ -3,7 +3,7 @@
 // designs it. Each idea keeps an open GitHub issue where people collaborate on it, and the
 // card lists who has joined in. Adding one: see .agents/skills/add-idea/SKILL.md.
 
-const REPO = 'mfprado/open-source-modular-furniture';
+const REPO = 'open-source-furniture/open-source-modular-furniture';
 
 export const IDEAS = [
   {
