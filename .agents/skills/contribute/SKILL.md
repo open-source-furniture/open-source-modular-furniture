@@ -80,7 +80,7 @@ Check what's already done; skip what is.
      rather stay in the cloud, you run the site and show them screenshots instead.
    - **The project isn't on their computer yet** (the usual first time: they chose a
      folder such as Documents and asked you to clone the repository): clone it there with
-     `git clone https://github.com/mfprado/open-source-modular-furniture.git`, then keep
+     `git clone https://github.com/open-source-furniture/open-source-modular-furniture.git`, then keep
      working inside the clone in this same session: run every command from that folder,
      and read its `AGENTS.md` and this skill from there. Tell them: "Downloaded. Next
      time, click **Choose…**, pick the folder *open-source-modular-furniture* inside
@@ -95,11 +95,11 @@ Check what's already done; skip what is.
    one line and carry on, since the site itself doesn't need it.
 3. **Their copy on GitHub (fork).** Check `git remote -v`.
    - `origin` is their own fork: good.
-   - `origin` is `mfprado/open-source-modular-furniture` and they are not the owner: they
+   - `origin` is `open-source-furniture/open-source-modular-furniture` and they are not the owner: they
      need a fork to send changes from. If `gh` is installed and signed in (`gh auth
      status`), run `gh repo fork --remote` (renames the original to `upstream`, adds their
      fork as `origin`). Otherwise walk them through it: open
-     https://github.com/mfprado/open-source-modular-furniture, click **Fork**, then
+     https://github.com/open-source-furniture/open-source-modular-furniture, click **Fork**, then
      **Create fork**, and tell you their GitHub username; then
      `git remote rename origin upstream` and
      `git remote add origin https://github.com/<username>/open-source-modular-furniture.git`.
@@ -127,7 +127,7 @@ Run it in the background (or in a second terminal if your agent can't), then:
   something like:
 
   > I've started a private copy of the website on your computer. Think of it as a
-  > prototype on your workbench: the real site (mfprado.github.io/…) is the shop window
+  > prototype on your workbench: the real site (open-source-furniture.github.io/…) is the shop window
   > everyone sees, and this copy is yours to try things on. Nobody else can see it, and
   > nothing you do here changes the real site.
   >
@@ -284,11 +284,11 @@ write "None" rather than deleting one.
    - **Assumptions to verify** and **Next steps**.
    - The checklist, ticked honestly. Leave a box unticked and say why rather than ticking
      something that wasn't done.
-3. Open it against `mfprado/open-source-modular-furniture`, branch `main`:
-   - with `gh`: `gh pr create --repo mfprado/open-source-modular-furniture --base main
+3. Open it against `open-source-furniture/open-source-modular-furniture`, branch `main`:
+   - with `gh`: `gh pr create --repo open-source-furniture/open-source-modular-furniture --base main
      --title "<title>" --body-file <file>`;
    - without `gh`: open
-     `https://github.com/mfprado/open-source-modular-furniture/compare/main...<username>:<branch>?expand=1`
+     `https://github.com/open-source-furniture/open-source-modular-furniture/compare/main...<username>:<branch>?expand=1`
      for them and give them the description to paste.
    Title: `Add <piece> configurator`, `Add <option> to the <piece>`, `Fix <what>`.
 4. **Screenshots into the PR.** GitHub only takes images uploaded through the page. Tell

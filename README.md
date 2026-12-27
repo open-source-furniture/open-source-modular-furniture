@@ -3,7 +3,7 @@
 An open source furniture project. Standard off-the-shelf parts, sized to
 your space, with everything you need to buy and build them.
 
-Live: https://mfprado.github.io/open-source-modular-furniture/
+Live: https://open-source-furniture.github.io/open-source-modular-furniture/
 
 Calculator for minimalist rod and acrylic shelf units in the style of the HushLume
 3 tier keyboard stand. Enter width, depth, total height and number of shelves; get a
@@ -35,7 +35,7 @@ https://github.com/user-attachments/assets/7c24820d-a20d-40ba-b46a-5c2258b0ef55
 2. Say:
 
    ```text
-   I want to work on this repository https://github.com/mfprado/open-source-modular-furniture. Clone it and let's start working there.
+   I want to work on this repository https://github.com/open-source-furniture/open-source-modular-furniture. Clone it and let's start working there.
    ```
 
    Next time, choose the `open-source-modular-furniture` folder and just say
@@ -70,7 +70,7 @@ an entry in `TABS` in `src/main.js` with the same id. Give it a `render` too: a 
 ## Ideas
 
 The Ideas page is a board of pieces that are not in the configurator yet. Suggest one by
-[opening an idea issue](https://github.com/mfprado/open-source-modular-furniture/issues/new?template=idea.md).
+[opening an idea issue](https://github.com/open-source-furniture/open-source-modular-furniture/issues/new?template=idea.md).
 
 Each idea keeps its issue **open**: it's where anyone who wants to help build it leaves
 notes, links and pictures. The card on the board links to the issue and lists its
