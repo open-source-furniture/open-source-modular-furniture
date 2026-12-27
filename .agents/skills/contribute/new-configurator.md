@@ -181,8 +181,10 @@ pages.
 
 ### 10. Finish
 
-- **README**: a short section on the new piece (what it is, how it's built) like the
-  *Construction* section, and its unknowns under *Assumptions to verify*.
+- **`docs/construction.md`**: a short section on how the new piece is built, like the
+  existing ones, and its unknowns under *Assumptions to verify*.
+- **README**: one line for the piece in the *Pieces* list. Keep the README short; details
+  go in `docs/`.
 - **Ideas board**: if the piece came from an idea, remove its card from `src/ideas.js`,
   since it now has its own page, and use `Closes #<issue>` in the PR.
 - `index.html` `<meta name="description">` and the intro can mention the new piece; ask

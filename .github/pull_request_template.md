@@ -52,7 +52,7 @@ Scenarios checked on the site:
 
 ## Assumptions to verify
 
-<!-- Sizes or facts nobody has confirmed yet (also listed in the README). "None" if none. -->
+<!-- Sizes or facts nobody has confirmed yet (also listed in docs/construction.md). "None" if none. -->
 
 ## Next steps
 
